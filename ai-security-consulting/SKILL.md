@@ -2,7 +2,7 @@
 name: ai-security-consulting
 description: Guide defensive AI security consulting for enterprise LLM apps, AI vendors, and agents. Use for discovery, risk prioritization, control evidence, go-live decisions, and remediation planning; not for exploitation or certification.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # مشاورهٔ امنیت هوش مصنوعی

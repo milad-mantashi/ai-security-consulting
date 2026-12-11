@@ -1,24 +1,24 @@
-# AI Security Consulting Skill | اسکیل مشاورهٔ امنیت هوش مصنوعی
+# AI Security Consulting Skill
 
-A Persian-first, evidence-based Agent Skill for defensive security consulting on LLM applications, AI vendors, and agents. It turns discovery into a scoped risk register, control acceptance criteria, and a go-live decision. It does not scan systems, change controls, or certify compliance.
+[راهنمای فارسی](README.fa.md) · [Releases](../../releases)
 
-‏این اسکیل برای مشاورهٔ دفاعی طراحی شده است: از جلسهٔ کشف تا گزارش ریسک، معیار پذیرش کنترل‌ها و تصمیم آمادگی بهره‌برداری. این مخزن شامل هیچ دادهٔ مشتری، ترافیک واقعی یا جزئیات پروژهٔ خصوصی نیست.
+An evidence-based Agent Skill for defensive security consulting on LLM applications, AI vendors, and agents. It turns discovery into a scoped risk register, control acceptance criteria, and a go-live decision. It does not scan systems, change controls, or certify compliance. Examples contain synthetic data only.
 
-## ‏موارد استفاده
+## Use cases
 
-| سناریو | خروجی مورد انتظار |
+| Scenario | Expected deliverable |
 | --- | --- |
-| ‏ارزیابی یک ایجنت سازمانی پیش از راه‌اندازی | ‏نقشهٔ اختیارات، داده و ابزار؛ فهرست موارد مسدودکنندهٔ بهره‌برداری |
-| ‏بازبینی فروشندهٔ هوش مصنوعی | ‏پرسش‌های مقصد پردازش، نگهداری، حذف، مجوز و شواهد |
-| ‏بازبینی یک کنترل موجود | ‏تفکیک سیاست مکتوب از اجرای واقعی و معیار پذیرش قابل اندازه‌گیری |
-| ‏جلسهٔ مشاوره با شواهد ناکافی | ‏فهرست اطلاعات لازم، مالک پیگیری و تصمیم مشروط بدون ادعای قطعی |
+| Review an agent before launch | Map tools, permissions and data; identify launch blockers |
+| Review an AI vendor | Ask for evidence of processing destinations, retention, deletion and access |
+| Review an existing control | Separate a written policy from enforcement; define an acceptance criterion |
+| Run a discovery meeting with incomplete evidence | List missing evidence, who will obtain it, and which decision remains conditional |
 
-## ‏روش استفاده
+## How to use
 
-1. ‏بستهٔ نسخهٔ ثابت را از [Releases](../../releases) بگیرید یا نسخهٔ تگ‌شده را کلون کنید.
-2. ‏پوشهٔ `ai-security-consulting` را به‌صورت کامل، همراه `references/`، در مسیر مهارت‌های پشتیبانی‌شدهٔ میزبان خود قرار دهید. مسیر نصب به میزبان بستگی دارد. اگر میزبان از مهارت‌ها پشتیبانی نمی‌کند، فایل `SKILL.md` و مراجع مرتبط را به‌صورت ورودی صریح به ایجنت بدهید.
-3. ‏دامنه، تصمیم موردنیاز، شواهد مجاز و کارهای ممنوع را در درخواست بنویسید. با دادهٔ ساختگی یا پالایش‌شده شروع کنید.
-4. ‏نتیجه را قبل از استفادهٔ حرفه‌ای مرور کنید: آیا ادعا، مشاهده و فرضیه جدا هستند؟ هر یافته شاهد و معیار پذیرش دارد؟ مسئولیت انسانی روشن است؟
+1. Download a pinned archive from [Releases](../../releases) or clone the matching Git tag.
+2. Place the whole `ai-security-consulting` folder, including `references/`, in the skills path documented by your host. If the host does not support skills, pass [SKILL.md](ai-security-consulting/SKILL.md) and its relevant references explicitly. The current skill instructions and detailed examples are in Persian; this English guide covers setup and use.
+3. State the scope, decision, permitted evidence and prohibited actions. Start with synthetic or properly redacted inputs.
+4. Review the report before relying on it: observations, claims and hypotheses must be separate, and each finding needs evidence, an owner and an acceptance criterion.
 
 ```text
 Use ai-security-consulting to review a synthetic internal assistant before launch.
@@ -28,18 +28,18 @@ Give me an evidence ledger, prioritized risk register, and a go-live recommendat
 State what you could not verify.
 ```
 
-‏[مثال کامل با دادهٔ ساختگی](examples/synthetic-assistant.md) · [دستور اسکیل](ai-security-consulting/SKILL.md) · [منابع و معیارهای پذیرش](ai-security-consulting/references/assessment.md)
+[Walkthrough in Persian](examples/synthetic-assistant.md) · [Evidence and acceptance criteria](ai-security-consulting/references/assessment.md)
 
-## ‏منابع و حدود استفاده
+## Sources and limitations
 
-- ‏[Cyber Security Services، صفحهٔ خدمات](https://cybersecurityservices.com/ai-security/): منبع الهام برای دامنهٔ خدمت، نه شاهد اثربخشی یا انطباق. ادعاهای تبلیغاتی وارد اسکیل نشده‌اند.
-- ‏[NIST AI RMF 1.0](https://doi.org/10.6028/NIST.AI.100-1) و [نمایهٔ هوش مصنوعی مولد](https://doi.org/10.6028/NIST.AI.600-1): مبنای دسته‌بندی و مدیریت ریسک.
-- ‏[ISO/IEC 42001:2023](https://www.iso.org/standard/81230.html): مرجع نظام مدیریت، بدون ادعای ممیزی یا گواهی.
-- ‏[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/): واژگان دسته‌بندی ریسک فنی، نه ادعای پوشش کامل.
-- ‏[Agent Skills specification](https://agentskills.io/specification): قالب بسته. [Book-to-Skill](https://github.com/virgiliojr94/book-to-skill): استخراج متن پالایش‌شده؛ اسکیل و مثال‌ها بر اساس آن تدوین و بازبینی شده‌اند.
+- [Cyber Security Services](https://cybersecurityservices.com/ai-security/): inspiration for service scope, not evidence of effectiveness or compliance. Promotional claims were excluded.
+- [NIST AI RMF 1.0](https://doi.org/10.6028/NIST.AI.100-1) and [Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1): risk classification and management references.
+- [ISO/IEC 42001:2023](https://www.iso.org/standard/81230.html): AI management-system reference; no audit or certification claim.
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/): technical risk terminology, not a coverage claim.
+- [Agent Skills specification](https://agentskills.io/specification): packaging format. [Book-to-Skill](https://github.com/virgiliojr94/book-to-skill): extraction of curated source notes.
 
-## ‏نسخه‌بندی و اعتبارسنجی
+The package structure, relative links and archive have been checked. Independent multi-host behavior has not been evaluated. Outputs are advisory, not authorization to run tests or legal advice.
 
-‏نسخه در `SKILL.md` و `CHANGELOG.md` ثبت و هر انتشار با تگ ثابت `vMAJOR.MINOR.PATCH` مشخص می‌شود. از [SemVer 2.0.0](https://semver.org/) پیروی می‌کنیم: تغییر ناسازگار در ورودی، نوع خروجی یا قرارداد ارزیابی، نسخهٔ اصلی؛ قابلیت سازگار، نسخهٔ فرعی؛ اصلاح سازگار، نسخهٔ وصله. تگ منتشرشده جابه‌جا نمی‌شود.
+## Versioning
 
-‏برای نسخهٔ اول، ساختار، مراجع داخلی و آرشیو بسته بررسی شده‌اند. سناریوهای رفتاری نوشته شده‌اند اما ارزیابی مستقل چندمیزبانه هنوز انجام نشده است. خروجی اسکیل گزارش مشورتی است، نه مجوز اجرای تست یا نظر حقوقی.
+Releases follow [SemVer 2.0.0](https://semver.org/). The release tag, skill metadata and [changelog](CHANGELOG.md) use the same version. See [the release checklist](RELEASING.md) for documentation parity, source review, tagging and integrity checks.
