@@ -30,12 +30,14 @@ State what you could not verify.
 
 ‏[مثال کامل با دادهٔ ساختگی](examples/synthetic-assistant.md) · [دستور اسکیل](ai-security-consulting/SKILL.md) · [منابع و معیارهای پذیرش](ai-security-consulting/references/assessment.md)
 
+‏برای بررسی Release و آمادگی عملیاتی، از [چک‌لیست Supply Chain و Incident Readiness](ai-security-consulting/references/readiness.md) استفاده کن تا هر مدرک به مالک و معیار پذیرش وصل شود.
+
 ## ‏منابع و حدود استفاده
 
 - ‏[Cyber Security Services، صفحهٔ خدمات](https://cybersecurityservices.com/ai-security/): منبع الهام برای دامنهٔ خدمت، نه شاهد اثربخشی یا انطباق. ادعاهای تبلیغاتی وارد اسکیل نشده‌اند.
 - ‏[NIST AI RMF 1.0](https://doi.org/10.6028/NIST.AI.100-1) و [نمایهٔ هوش مصنوعی مولد](https://doi.org/10.6028/NIST.AI.600-1): مبنای دسته‌بندی و مدیریت ریسک.
 - ‏[ISO/IEC 42001:2023](https://www.iso.org/standard/81230.html): مرجع نظام مدیریت، بدون ادعای ممیزی یا گواهی.
-- ‏[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/): واژگان دسته‌بندی ریسک فنی، نه ادعای پوشش کامل.
+- ‏[OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/): واژگان دسته‌بندی ریسک فنی، نه ادعای پوشش کامل.
 - ‏[Agent Skills specification](https://agentskills.io/specification): قالب بسته. [Book-to-Skill](https://github.com/virgiliojr94/book-to-skill): استخراج متن پالایش‌شده؛ اسکیل و مثال‌ها بر اساس آن تدوین و بازبینی شده‌اند.
 
 ## ‏نسخه‌بندی و اعتبارسنجی

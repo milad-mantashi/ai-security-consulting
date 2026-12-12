@@ -30,12 +30,14 @@ State what you could not verify.
 
 [Walkthrough in Persian](examples/synthetic-assistant.md) · [Evidence and acceptance criteria](ai-security-consulting/references/assessment.md)
 
+For release and operational-readiness reviews, use the [Supply Chain and Incident Readiness checklist](ai-security-consulting/references/readiness.md) to link evidence to an owner and an acceptance criterion.
+
 ## Sources and limitations
 
 - [Cyber Security Services](https://cybersecurityservices.com/ai-security/): inspiration for service scope, not evidence of effectiveness or compliance. Promotional claims were excluded.
 - [NIST AI RMF 1.0](https://doi.org/10.6028/NIST.AI.100-1) and [Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1): risk classification and management references.
 - [ISO/IEC 42001:2023](https://www.iso.org/standard/81230.html): AI management-system reference; no audit or certification claim.
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/): technical risk terminology, not a coverage claim.
+- [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/): technical risk terminology, not a coverage claim.
 - [Agent Skills specification](https://agentskills.io/specification): packaging format. [Book-to-Skill](https://github.com/virgiliojr94/book-to-skill): extraction of curated source notes.
 
 The package structure, relative links and archive have been checked. Independent multi-host behavior has not been evaluated. Outputs are advisory, not authorization to run tests or legal advice.

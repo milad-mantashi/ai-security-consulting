@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0] - 2026-12-12
+
+- Versioned the OWASP LLM mapping for 2026 while preserving historical 2025 IDs.
+- Added evidence, ownership and acceptance criteria for Supply Chain, Release Gate, Incident Response and Recovery.
+- Added synthetic acceptance scenarios; independent host behavior testing remains unrun.
+
 ## [1.0.1] - 2026-12-11
 
 - Made English the primary guide and linked a separate Persian guide.

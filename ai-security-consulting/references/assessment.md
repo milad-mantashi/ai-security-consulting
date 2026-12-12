@@ -8,7 +8,15 @@
 ## مراجع اولیه
 - [NIST AI 100-1](https://doi.org/10.6028/NIST.AI.100-1) برای Govern/Map/Measure/Manage: تعیین مسئولیت، شناخت زمینه، اندازه‌گیری و تصمیم دربارهٔ ریسک. [NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1) مکمل مختص هوش مصنوعی مولد است.
 - [ISO/IEC 42001:2023](https://www.iso.org/standard/81230.html) مرجع نظام مدیریت AI؛ فقط دامنهٔ عمومی مرجع مبناست. شمارهٔ کنترل، انطباق یا نتیجهٔ گواهی بدون متن معتبر و ممیزی ادعا نشود.
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) برای طبقه‌بندی ریسک فنی؛ در نگاشت به شناسه‌های نسخهٔ ۲۰۲۵، افشای داده LLM02، پردازش نامناسب خروجی LLM05 و اختیار بیش‌ازحد LLM06 هستند. قبل از گزارش رسمی، نسخه و نگاشت جاری را تأیید کن.
+- [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/) برای دسته‌بندی ریسک فنی. شناسه‌های گزارش قدیمی را با برچسب ۲۰۲۵ حفظ کن؛ نگاشت را بر اساس **نام ریسک** انجام بده، نه صرفاً شماره.
+
+| ریسک | OWASP LLM 2025 | OWASP LLM 2026 |
+|---|---|---|
+| Sensitive Information Disclosure | `LLM02:2025` | `LLM02:2026` |
+| Excessive Agency | `LLM06:2025` | `LLM03:2026` |
+| Improper Output Handling | `LLM05:2025` | `LLM10:2026` |
+
+- [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) فهرست مستقل Agentهاست؛ شناسه‌های آن را با شناسه‌های LLM یکی نگیر.
 
 ## چک‌های دفاعی پیشنهادی (نه ادعای منبع)
 | نگرانی | سند قابل قبول | معیار نمونه در محیط مجاز |
